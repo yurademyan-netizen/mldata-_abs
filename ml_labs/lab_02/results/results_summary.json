@@ -1,0 +1,234 @@
+{
+ "windows": {
+  "1": {
+   "test": 176,
+   "train": 173,
+   "validation": 176
+  },
+  "3": {
+   "test": 57,
+   "train": 57,
+   "validation": 58
+  }
+ },
+ "fisher": {
+  "gyro_mag_mean": 58.64,
+  "gyro_mag_rms": 58.59,
+  "acc_mag_iqr": 28.61,
+  "gyro_mag_std": 24.04,
+  "acc_mag_std": 23.43,
+  "acc_mag_rms": 17.38,
+  "acc_mag_mean": 17.1,
+  "gyro_mag_iqr": 15.71,
+  "gyro_mag_range": 8.24,
+  "acc_mag_range": 5.87
+ },
+ "selection": [
+  {
+   "вікно, с": 1,
+   "T_rest_a": 0.348,
+   "T_rest_g": 0.377,
+   "T_run_a": 3.365,
+   "T_run_g": 2.791,
+   "val accuracy": 0.977,
+   "val macro-F1": 0.989,
+   "val unknown, %": 2.3,
+   "val вікон": 176
+  },
+  {
+   "вікно, с": 3,
+   "T_rest_a": 0.269,
+   "T_rest_g": 0.297,
+   "T_run_a": 3.158,
+   "T_run_g": 2.844,
+   "val accuracy": 1.0,
+   "val macro-F1": 1.0,
+   "val unknown, %": 0.0,
+   "val вікон": 58
+  }
+ ],
+ "config": {
+  "version": "rules_v1",
+  "window_s": 3.0,
+  "step_s": 3.0,
+  "fs_hz": 50.0,
+  "max_gap_s": 0.1,
+  "min_fill": 0.9,
+  "feature_acc": "acc_mag_std",
+  "feature_gyro": "gyro_mag_rms",
+  "ddof": 0,
+  "units": {
+   "acc": "m/s^2 (with gravity)",
+   "gyro": "rad/s"
+  },
+  "thresholds": {
+   "rest_acc": 0.2692,
+   "rest_gyro": 0.2973,
+   "run_acc": 3.1575,
+   "run_gyro": 2.8444
+  },
+  "classes": [
+   "standing",
+   "walking",
+   "running"
+  ],
+  "rules": [
+   "std|a| < rest_acc and rms|w| < rest_gyro -> standing",
+   "std|a| >= run_acc and rms|w| >= run_gyro -> running",
+   "rest <= both < run -> walking",
+   "otherwise -> unknown; non-finite or <90% samples -> invalid_input"
+  ]
+ },
+ "test": {
+  "windows": 57,
+  "evaluated": 57,
+  "accuracy": 0.8772,
+  "macro_f1": 0.9247,
+  "unknown": 7,
+  "invalid": 0,
+  "cm": [
+   [
+    18,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    12,
+    0,
+    7
+   ],
+   [
+    0,
+    0,
+    20,
+    0
+   ]
+  ],
+  "per_class": {
+   "standing": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 18.0
+   },
+   "walking": {
+    "precision": 1.0,
+    "recall": 0.632,
+    "f1-score": 0.774,
+    "support": 19.0
+   },
+   "running": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 20.0
+   }
+  }
+ },
+ "wrong": [
+  {
+   "session_id": "P01_walking_03",
+   "window": 4,
+   "true_activity": "walking",
+   "predicted_activity": "unknown",
+   "acc_mag_std": 3.436,
+   "gyro_mag_rms": 2.306
+  },
+  {
+   "session_id": "P01_walking_03",
+   "window": 6,
+   "true_activity": "walking",
+   "predicted_activity": "unknown",
+   "acc_mag_std": 3.289,
+   "gyro_mag_rms": 2.344
+  },
+  {
+   "session_id": "P01_walking_03",
+   "window": 9,
+   "true_activity": "walking",
+   "predicted_activity": "unknown",
+   "acc_mag_std": 3.176,
+   "gyro_mag_rms": 2.019
+  },
+  {
+   "session_id": "P01_walking_03",
+   "window": 11,
+   "true_activity": "walking",
+   "predicted_activity": "unknown",
+   "acc_mag_std": 3.275,
+   "gyro_mag_rms": 2.569
+  },
+  {
+   "session_id": "P01_walking_03",
+   "window": 12,
+   "true_activity": "walking",
+   "predicted_activity": "unknown",
+   "acc_mag_std": 3.341,
+   "gyro_mag_rms": 2.333
+  },
+  {
+   "session_id": "P01_walking_03",
+   "window": 16,
+   "true_activity": "walking",
+   "predicted_activity": "unknown",
+   "acc_mag_std": 3.016,
+   "gyro_mag_rms": 2.988
+  },
+  {
+   "session_id": "P01_walking_03",
+   "window": 18,
+   "true_activity": "walking",
+   "predicted_activity": "unknown",
+   "acc_mag_std": 3.555,
+   "gyro_mag_rms": 2.104
+  }
+ ],
+ "test_ranges": {
+  "standing": {
+   "a": [
+    0.016,
+    0.039
+   ],
+   "g": [
+    0.027,
+    0.063
+   ]
+  },
+  "walking": {
+   "a": [
+    1.878,
+    3.555
+   ],
+   "g": [
+    2.01,
+    2.988
+   ]
+  },
+  "running": {
+   "a": [
+    4.577,
+    6.621
+   ],
+   "g": [
+    3.379,
+    4.923
+   ]
+  }
+ },
+ "checks": [
+  {
+   "файл": "no_acc_y.csv",
+   "результат": "відмова: немає обов'язкової колонки (код 2)"
+  },
+  {
+   "файл": "nan_values.csv",
+   "результат": "{'ok': 3, 'invalid_input': 1}"
+  },
+  {
+   "файл": "too_short.csv",
+   "результат": "відмова: жодного повного вікна (код 3)"
+  }
+ ]
+}

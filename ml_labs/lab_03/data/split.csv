@@ -1,0 +1,10 @@
+participant_id,session_id,activity,split,samples,duration_s
+P01,P01_running_01,running,train,2731,54.6
+P01,P01_running_02,running,validation,3014,60.3
+P01,P01_running_03,running,test,3102,62.0
+P01,P01_standing_01,standing,train,2670,53.4
+P01,P01_standing_02,standing,validation,2697,53.9
+P01,P01_standing_03,standing,test,2801,56.0
+P01,P01_walking_01,walking,train,3337,66.7
+P01,P01_walking_02,walking,validation,3178,63.6
+P01,P01_walking_03,walking,test,2929,58.6

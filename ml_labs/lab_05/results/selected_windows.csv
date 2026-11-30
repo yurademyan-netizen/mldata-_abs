@@ -1,0 +1,4 @@
+window_id,session_id,t_start_ms,true,statistical,ml,mlp,amag_std,ax_mean,gyro_mag_rms
+P01_walking_03_w020,P01_walking_03,1795633199348.524,walking,walking,running,running,2.865,-1.762,2.4039
+P01_walking_03_w022,P01_walking_03,1795633202356.45,walking,unknown,running,running,3.275,-2.037,2.5687
+P01_walking_03_w010,P01_walking_03,1795633184358.961,walking,walking,walking,standing,2.016,-2.075,2.2746

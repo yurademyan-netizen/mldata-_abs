@@ -1,0 +1,32 @@
+{
+  "version": "rules_v1",
+  "window_s": 3.0,
+  "step_s": 3.0,
+  "fs_hz": 50.0,
+  "max_gap_s": 0.1,
+  "min_fill": 0.9,
+  "feature_acc": "acc_mag_std",
+  "feature_gyro": "gyro_mag_rms",
+  "ddof": 0,
+  "units": {
+    "acc": "m/s^2 (with gravity)",
+    "gyro": "rad/s"
+  },
+  "thresholds": {
+    "rest_acc": 0.2692,
+    "rest_gyro": 0.2973,
+    "run_acc": 3.1575,
+    "run_gyro": 2.8444
+  },
+  "classes": [
+    "standing",
+    "walking",
+    "running"
+  ],
+  "rules": [
+    "std|a| < rest_acc and rms|w| < rest_gyro -> standing",
+    "std|a| >= run_acc and rms|w| >= run_gyro -> running",
+    "rest <= both < run -> walking",
+    "otherwise -> unknown; non-finite or <90% samples -> invalid_input"
+  ]
+}

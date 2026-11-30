@@ -1,0 +1,112 @@
+{
+ "classes": [
+  "standing",
+  "walking",
+  "running"
+ ],
+ "feature_order": [
+  "ax_mean",
+  "ax_std",
+  "ax_rms",
+  "ay_mean",
+  "ay_std",
+  "ay_rms",
+  "az_mean",
+  "az_std",
+  "az_rms",
+  "amag_mean",
+  "amag_std",
+  "amag_rms"
+ ],
+ "channels": {
+  "acc": [
+   "ax",
+   "ay",
+   "az"
+  ],
+  "gyro": [
+   "gx",
+   "gy",
+   "gz"
+  ]
+ },
+ "units": {
+  "timestamp": "ms (epoch)",
+  "acc": "m/s^2, with gravity",
+  "gyro": "rad/s"
+ },
+ "fs_hz": 50,
+ "window_samples": 150,
+ "step_samples": 75,
+ "window_s": 3.0,
+ "step_s": 1.5,
+ "max_gap_ms": 100.0,
+ "std_ddof": 0,
+ "csv": {
+  "separator": ",",
+  "required": [
+   "timestamp",
+   "ax",
+   "ay",
+   "az",
+   "gx",
+   "gy",
+   "gz",
+   "participant_id",
+   "session_id"
+  ],
+  "label": "label (лише для /evaluate)"
+ },
+ "models": {
+  "statistical": {
+   "version": "rules_v1",
+   "source": "ЛР2",
+   "features": [
+    "acc_mag_std",
+    "gyro_mag_rms"
+   ],
+   "thresholds": {
+    "rest_acc": 0.2692,
+    "rest_gyro": 0.2973,
+    "run_acc": 3.1575,
+    "run_gyro": 2.8444
+   }
+  },
+  "ml": {
+   "version": "ml_lr_v1",
+   "source": "ЛР3",
+   "type": "Logistic Regression (C=0.1)",
+   "train_versions": {
+    "python": "3.13.18",
+    "sklearn": "1.9.1",
+    "numpy": "2.5.3",
+    "pandas": "3.0.5",
+    "joblib": "1.6.0"
+   }
+  },
+  "mlp": {
+   "version": "mlp_v1",
+   "source": "ЛР4",
+   "framework": "pytorch",
+   "classes": [
+    "standing",
+    "walking",
+    "running"
+   ],
+   "train_versions": {
+    "python": "3.14.3",
+    "torch": "2.15.0+cpu",
+    "sklearn": "1.9.1",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1"
+   }
+  }
+ },
+ "service_versions": {
+  "python": "3.14.3",
+  "sklearn": "1.9.1",
+  "torch": "2.15.0+cpu",
+  "fastapi": "0.165.0",
+  "streamlit": "1.67.0"
+ }
+}

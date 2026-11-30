@@ -1,0 +1,38 @@
+{
+ "model": "Logistic Regression",
+ "params": "C=0.1",
+ "pipeline_file": "activity_pipeline.joblib",
+ "feature_order": [
+  "ax_mean",
+  "ax_std",
+  "ax_rms",
+  "ay_mean",
+  "ay_std",
+  "ay_rms",
+  "az_mean",
+  "az_std",
+  "az_rms",
+  "amag_mean",
+  "amag_std",
+  "amag_rms"
+ ],
+ "classes": [
+  "running",
+  "standing",
+  "walking"
+ ],
+ "window_samples": 150,
+ "step_samples": 75,
+ "fs_hz": 50.0,
+ "acc_units": "m/s^2 with gravity",
+ "std_ddof": 0,
+ "seed": 42,
+ "split_file": "data/split.csv",
+ "versions": {
+  "python": "3.13.18",
+  "sklearn": "1.9.1",
+  "numpy": "2.5.3",
+  "pandas": "3.0.5",
+  "joblib": "1.6.0"
+ }
+}

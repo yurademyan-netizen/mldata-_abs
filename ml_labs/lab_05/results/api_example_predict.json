@@ -1,0 +1,50 @@
+{
+ "method": "all",
+ "windows": [
+  {
+   "window_id": "P01_walking_03_w001",
+   "participant_id": "P01",
+   "session_id": "P01_walking_03",
+   "t_start": 1795633170866.032,
+   "t_end": 1795633173843.909,
+   "results": [
+    {
+     "method": "statistical",
+     "predicted_label": "walking",
+     "model_version": "rules_v1",
+     "processing_ms": 0.0729,
+     "class_scores": null,
+     "diagnostics": {
+      "acc_mag_std": 2.8002,
+      "gyro_mag_rms": 2.2726
+     }
+    },
+    {
+     "method": "ml",
+     "predicted_label": "running",
+     "model_version": "ml_lr_v1",
+     "processing_ms": 0.5258,
+     "class_scores": {
+      "running": 0.509509,
+      "standing": 0.076153,
+      "walking": 0.414338
+     }
+    },
+    {
+     "method": "mlp",
+     "predicted_label": "running",
+     "model_version": "mlp_v1",
+     "processing_ms": 0.3777,
+     "class_scores": {
+      "standing": 0.131043,
+      "walking": 0.252302,
+      "running": 0.616655
+     }
+    }
+   ]
+  }
+ ],
+ "accepted_windows": 38,
+ "rejected_windows": 0,
+ "warnings": []
+}

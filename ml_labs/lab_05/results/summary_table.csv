@@ -1,0 +1,4 @@
+method,version,test_windows,accuracy,macro_f1,median_ms_per_window
+statistical,rules_v1,114,0.8947,0.9375,0.0299
+ml,ml_lr_v1,114,0.7719,0.7449,0.3993
+mlp,mlp_v1,114,0.6754,0.565,0.3537

@@ -1,0 +1,264 @@
+{
+ "summary": [
+  {
+   "method": "statistical",
+   "version": "rules_v1",
+   "test_windows": 114,
+   "accuracy": 0.8947,
+   "macro_f1": 0.9375,
+   "median_ms_per_window": 0.0299
+  },
+  {
+   "method": "ml",
+   "version": "ml_lr_v1",
+   "test_windows": 114,
+   "accuracy": 0.7719,
+   "macro_f1": 0.7449,
+   "median_ms_per_window": 0.3993
+  },
+  {
+   "method": "mlp",
+   "version": "mlp_v1",
+   "test_windows": 114,
+   "accuracy": 0.6754,
+   "macro_f1": 0.565,
+   "median_ms_per_window": 0.3537
+  }
+ ],
+ "metrics": {
+  "statistical": {
+   "accuracy": 0.8947,
+   "macro_f1": 0.9375,
+   "per_class": {
+    "standing": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1-score": 1.0,
+     "support": 36.0
+    },
+    "walking": {
+     "precision": 1.0,
+     "recall": 0.6842,
+     "f1-score": 0.8125,
+     "support": 38.0
+    },
+    "running": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1-score": 1.0,
+     "support": 40.0
+    }
+   },
+   "labels": [
+    "standing",
+    "walking",
+    "running",
+    "unknown"
+   ],
+   "confusion_matrix": [
+    [
+     36,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     26,
+     0,
+     12
+    ],
+    [
+     0,
+     0,
+     40,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "n_windows": 114,
+   "no_predictions_for": [],
+   "no_examples_for": []
+  },
+  "ml": {
+   "accuracy": 0.7719,
+   "macro_f1": 0.7449,
+   "per_class": {
+    "standing": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1-score": 1.0,
+     "support": 36.0
+    },
+    "walking": {
+     "precision": 1.0,
+     "recall": 0.3158,
+     "f1-score": 0.48,
+     "support": 38.0
+    },
+    "running": {
+     "precision": 0.6061,
+     "recall": 1.0,
+     "f1-score": 0.7547,
+     "support": 40.0
+    }
+   },
+   "labels": [
+    "standing",
+    "walking",
+    "running",
+    "unknown"
+   ],
+   "confusion_matrix": [
+    [
+     36,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     12,
+     26,
+     0
+    ],
+    [
+     0,
+     0,
+     40,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "n_windows": 114,
+   "no_predictions_for": [],
+   "no_examples_for": []
+  },
+  "mlp": {
+   "accuracy": 0.6754,
+   "macro_f1": 0.565,
+   "per_class": {
+    "standing": {
+     "precision": 0.8571,
+     "recall": 1.0,
+     "f1-score": 0.9231,
+     "support": 36.0
+    },
+    "walking": {
+     "precision": 1.0,
+     "recall": 0.0263,
+     "f1-score": 0.0513,
+     "support": 38.0
+    },
+    "running": {
+     "precision": 0.5634,
+     "recall": 1.0,
+     "f1-score": 0.7207,
+     "support": 40.0
+    }
+   },
+   "labels": [
+    "standing",
+    "walking",
+    "running",
+    "unknown"
+   ],
+   "confusion_matrix": [
+    [
+     36,
+     0,
+     0,
+     0
+    ],
+    [
+     6,
+     1,
+     31,
+     0
+    ],
+    [
+     0,
+     0,
+     40,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "n_windows": 114,
+   "no_predictions_for": [],
+   "no_examples_for": []
+  }
+ },
+ "timing_protocol": {
+  "warmup_windows": 5,
+  "passes": 10,
+  "batch_windows": 114,
+  "measured": "підготовка входу методу + прогноз; без читання CSV, HTTP, графіків і метрик",
+  "cpu": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "system": "Windows-11-10.0.26200-SP0",
+  "device": "CPU",
+  "python": "3.14.3"
+ },
+ "rejected_windows": 0,
+ "warnings": [],
+ "n_disagreements": 37,
+ "disagreement_groups": [
+  {
+   "true": "walking",
+   "statistical": "unknown",
+   "ml": "running",
+   "mlp": "running",
+   "n": 11
+  },
+  {
+   "true": "walking",
+   "statistical": "unknown",
+   "ml": "walking",
+   "mlp": "running",
+   "n": 1
+  },
+  {
+   "true": "walking",
+   "statistical": "walking",
+   "ml": "running",
+   "mlp": "running",
+   "n": 15
+  },
+  {
+   "true": "walking",
+   "statistical": "walking",
+   "ml": "walking",
+   "mlp": "running",
+   "n": 4
+  },
+  {
+   "true": "walking",
+   "statistical": "walking",
+   "ml": "walking",
+   "mlp": "standing",
+   "n": 6
+  }
+ ],
+ "service_versions": {
+  "python": "3.14.3",
+  "sklearn": "1.9.1",
+  "torch": "2.15.0+cpu",
+  "fastapi": "0.165.0",
+  "streamlit": "1.67.0"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "framework": "pytorch",
+ "architecture": "12 -> Linear32+ReLU -> Linear16+ReLU -> Linear3 (logits)",
+ "model_file": "mlp_state.pt",
+ "scaler_file": "scaler.joblib",
+ "feature_order": [
+  "ax_mean",
+  "ax_std",
+  "ax_rms",
+  "ay_mean",
+  "ay_std",
+  "ay_rms",
+  "az_mean",
+  "az_std",
+  "az_rms",
+  "amag_mean",
+  "amag_std",
+  "amag_rms"
+ ],
+ "classes": [
+  "standing",
+  "walking",
+  "running"
+ ],
+ "window_samples": 150,
+ "step_samples": 75,
+ "fs_hz": 50,
+ "acc_units": "m/s^2 with gravity",
+ "std_ddof": 0,
+ "training": {
+  "optimizer": "Adam",
+  "lr": 0.001,
+  "batch_size": 32,
+  "max_epochs": 50,
+  "patience": 5,
+  "best_epoch": 50,
+  "seed": 42
+ },
+ "versions": {
+  "python": "3.14.3",
+  "torch": "2.15.0+cpu",
+  "sklearn": "1.9.1",
+  "numpy": "2.5.5",
+  "pandas": "3.1.1"
+ },
+ "model_version": "mlp_v1"
+}
