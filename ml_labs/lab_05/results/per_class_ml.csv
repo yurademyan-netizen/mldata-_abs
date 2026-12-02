@@ -1,4 +1,4 @@
 ,precision,recall,f1-score,support
-standing,1.0,1.0,1.0,36.0
-walking,1.0,0.3158,0.48,38.0
-running,0.6061,1.0,0.7547,40.0
+standing,0.5,1.0,0.6667,36.0
+walking,1.0,0.0526,0.1,38.0
+running,1.0,1.0,1.0,36.0

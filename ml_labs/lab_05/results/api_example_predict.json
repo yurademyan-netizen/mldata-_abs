@@ -2,43 +2,43 @@
  "method": "all",
  "windows": [
   {
-   "window_id": "P01_walking_03_w001",
+   "window_id": "P01_walking_03_w000",
    "participant_id": "P01",
    "session_id": "P01_walking_03",
-   "t_start": 1795633170866.032,
-   "t_end": 1795633173843.909,
+   "t_start": 1795633169367.101,
+   "t_end": 1795633172344.978,
    "results": [
     {
      "method": "statistical",
      "predicted_label": "walking",
      "model_version": "rules_v1",
-     "processing_ms": 0.0729,
+     "processing_ms": 0.1185,
      "class_scores": null,
      "diagnostics": {
-      "acc_mag_std": 2.8002,
-      "gyro_mag_rms": 2.2726
+      "acc_mag_std": 2.0082,
+      "gyro_mag_rms": 2.1352
      }
     },
     {
      "method": "ml",
-     "predicted_label": "running",
-     "model_version": "ml_lr_v1",
-     "processing_ms": 0.5258,
+     "predicted_label": "standing",
+     "model_version": "ml_knn_v1",
+     "processing_ms": 34.6749,
      "class_scores": {
-      "running": 0.509509,
-      "standing": 0.076153,
-      "walking": 0.414338
+      "running": 0.0,
+      "standing": 1.0,
+      "walking": 0.0
      }
     },
     {
      "method": "mlp",
-     "predicted_label": "running",
+     "predicted_label": "standing",
      "model_version": "mlp_v1",
-     "processing_ms": 0.3777,
+     "processing_ms": 21.9989,
      "class_scores": {
-      "standing": 0.131043,
-      "walking": 0.252302,
-      "running": 0.616655
+      "standing": 0.73655,
+      "walking": 0.262929,
+      "running": 0.000522
      }
     }
    ]

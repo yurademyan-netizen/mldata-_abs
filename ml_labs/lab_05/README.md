@@ -1,7 +1,7 @@
 # ЛР5 — сервіс розпізнавання фізичної активності (FastAPI + Streamlit)
 
 Дем'ян Юрій, ІХ-41. Три підходи з попередніх робіт працюють в одному сервісі на тих самих вікнах:
-статистичні правила (ЛР2), Logistic Regression (ЛР3), MLP на PyTorch (ЛР4).
+статистичні правила (ЛР2), k-NN (ЛР3, модель обрано за validation), MLP на PyTorch (ЛР4).
 
 ## Структура
 
@@ -16,21 +16,23 @@ lab_05/
   artifacts/               правила, Pipeline, ваги MLP, scaler, metadata.json
   data/                    test_labeled.csv, demo_unlabeled.csv, bad_*.csv, split.csv
   scripts/                 prepare_artifacts.py, make_demo_data.py, run_evaluation.py, check_service.py,
-                           make_report_figures.py
+                           make_report_figures.py, make_screenshots.py
   tests/test_core.py       автоматизовані тести (pytest)
   results/                 прогнози, метрики, checks.csv, api_example_predict.json
+  results/logs/            журнали запусків (pytest, check_service, uvicorn, Streamlit), відповіді HTTP, ui_checks.md
+  results/screenshots/     скриншоти /docs, /health і UI (Playwright)
   figures/                 схема потоку даних і сигнали вікон із розходженнями (для звіту)
-  screenshots/             скриншоти /docs і UI (повні та обрізані report_* для звіту)
   report.docx, report.pdf  звіт
 ```
 
-Перевірено: Python 3.14.3, FastAPI 0.165.0, uvicorn 0.54.0, python-multipart 0.0.34, Streamlit 1.67.0,
+Перевірено: Python 3.14.3, FastAPI 0.165.0, uvicorn 0.54.0, python-multipart 0.0.34, Streamlit 1.68.0,
 scikit-learn 1.9.1, PyTorch 2.15.0 (CPU).
 
 ## Запуск (з кореня `lab_05`, у віртуальному середовищі з `../requirements.txt`)
 
 ```
 python scripts/prepare_artifacts.py          # зібрати артефакти ЛР2–ЛР4 (після виконання notebook ЛР4)
+python scripts/make_demo_data.py             # data/test_labeled.csv, demo_unlabeled.csv, bad_*.csv з датасету ЛР1
 python -m pytest -q                          # тести ядра
 python scripts/run_evaluation.py             # фінальна таблиця метрик і часу → results/
 python scripts/check_service.py              # перевірки «сценарій — очікувано — фактично» → results/checks.csv
@@ -41,6 +43,23 @@ python -m streamlit run ui/app.py                                  # термі�
 ```
 
 API: http://127.0.0.1:8000/docs, UI: http://localhost:8501.
+Скриншоти (потрібні `pip install playwright` і Microsoft Edge): `python scripts/make_screenshots.py main`,
+потім зупинити uvicorn і `python scripts/make_screenshots.py down`.
+
+## Результати на спільному test (коло 3, 110 вікон 3 с / крок 1,5 с)
+
+| Підхід | Версія | accuracy | macro-F1 | мс на вікно (медіана) |
+|---|---|---|---|---|
+| Статистичні правила (ЛР2) | rules_v1 | 0,964 | 0,982 | 0,03 |
+| k-NN, k=5 (ЛР3) | ml_knn_v1 | 0,673 | 0,589 | 0,74 |
+| MLP (ЛР4) | mlp_v1 | 0,655 | 0,552 | 0,34 |
+
+Стояння й біг усі три підходи розпізнають без помилок. Різниця — лише на test-сесії ходьби (38 вікон): правила
+відносять 4 вікна до захисного стану `unknown` (std|a| і rms|ω| суперечать одне одному), k-NN — 36 вікон до
+стояння, MLP — усі 38. Причина — інший нахил телефона в test-сесії ходьби, до якого чутливі середні по осях
+(див. README ЛР3). Плутанини «ходьба → біг» немає в жодного підходу. Автоматичні перевірки `check_service.py` —
+16 з 16 OK, pytest — 9 passed; UI при вимкненому API показує повідомлення про недоступність
+(`results/screenshots/05_api_down.png`).
 
 ## Формат CSV
 

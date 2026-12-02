@@ -1,8 +1,8 @@
 {
- "model": "Logistic Regression (StandardScaler + LogisticRegression, C=0.1)",
+ "model": "k-NN (StandardScaler + KNeighborsClassifier, k=5)",
  "source": "ЛР3, обрано за validation",
  "val_macro_f1": 1.0,
- "test_macro_f1": 0.7449,
- "test_accuracy": 0.7719,
+ "test_macro_f1": 0.5889,
+ "test_accuracy": 0.6727,
  "note": "test уже використовувався в ЛР3 (обмеження незалежності перевірки)"
 }

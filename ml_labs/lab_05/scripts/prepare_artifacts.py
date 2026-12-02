@@ -51,6 +51,7 @@ except ImportError:
     pass
 
 CLASSES = ["standing", "walking", "running"]          # порядок для таблиць і матриць помилок
+ML_VERSION = {"Logistic Regression": "ml_lr_v1", "k-NN": "ml_knn_v1", "Random Forest": "ml_rf_v1"}
 assert set(CLASSES) == set(ml_meta["classes"]), "класи ML-моделі відрізняються"
 meta = {
     "classes": CLASSES,
@@ -64,7 +65,8 @@ meta = {
     "models": {
         "statistical": {"version": rules.get("version", "rules_v1"), "source": "ЛР2", "features": [rules["feature_acc"], rules["feature_gyro"]],
                         "thresholds": rules["thresholds"]},
-        "ml": {"version": "ml_lr_v1", "source": "ЛР3", "type": f"{ml_meta['model']} ({ml_meta['params']})",
+        "ml": {"version": ML_VERSION.get(ml_meta["model"], "ml_v1"), "source": "ЛР3",
+               "type": f"{ml_meta['model']} ({ml_meta['params']})",
                "train_versions": ml_meta["versions"]},
         "mlp": {"version": mlp_meta.get("model_version", "mlp_v1"), "source": "ЛР4", "framework": "pytorch",
                 "classes": mlp_meta.get("classes", ml_meta["classes"]), "train_versions": mlp_meta.get("versions")},

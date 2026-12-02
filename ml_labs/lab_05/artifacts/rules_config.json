@@ -14,9 +14,9 @@
   },
   "thresholds": {
     "rest_acc": 0.2692,
-    "rest_gyro": 0.2973,
-    "run_acc": 3.1575,
-    "run_gyro": 2.8444
+    "rest_gyro": 0.2658,
+    "run_acc": 3.637,
+    "run_gyro": 2.6508
   },
   "classes": [
     "standing",

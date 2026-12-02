@@ -3,32 +3,32 @@
   {
    "method": "statistical",
    "version": "rules_v1",
-   "test_windows": 114,
-   "accuracy": 0.8947,
-   "macro_f1": 0.9375,
-   "median_ms_per_window": 0.0299
+   "test_windows": 110,
+   "accuracy": 0.9636,
+   "macro_f1": 0.9815,
+   "median_ms_per_window": 0.0275
   },
   {
    "method": "ml",
-   "version": "ml_lr_v1",
-   "test_windows": 114,
-   "accuracy": 0.7719,
-   "macro_f1": 0.7449,
-   "median_ms_per_window": 0.3993
+   "version": "ml_knn_v1",
+   "test_windows": 110,
+   "accuracy": 0.6727,
+   "macro_f1": 0.5889,
+   "median_ms_per_window": 0.7361
   },
   {
    "method": "mlp",
    "version": "mlp_v1",
-   "test_windows": 114,
-   "accuracy": 0.6754,
-   "macro_f1": 0.565,
-   "median_ms_per_window": 0.3537
+   "test_windows": 110,
+   "accuracy": 0.6545,
+   "macro_f1": 0.5515,
+   "median_ms_per_window": 0.3368
   }
  ],
  "metrics": {
   "statistical": {
-   "accuracy": 0.8947,
-   "macro_f1": 0.9375,
+   "accuracy": 0.9636,
+   "macro_f1": 0.9815,
    "per_class": {
     "standing": {
      "precision": 1.0,
@@ -38,15 +38,15 @@
     },
     "walking": {
      "precision": 1.0,
-     "recall": 0.6842,
-     "f1-score": 0.8125,
+     "recall": 0.8947,
+     "f1-score": 0.9444,
      "support": 38.0
     },
     "running": {
      "precision": 1.0,
      "recall": 1.0,
      "f1-score": 1.0,
-     "support": 40.0
+     "support": 36.0
     }
    },
    "labels": [
@@ -64,14 +64,14 @@
     ],
     [
      0,
-     26,
+     34,
      0,
-     12
+     4
     ],
     [
      0,
      0,
-     40,
+     36,
      0
     ],
     [
@@ -81,31 +81,31 @@
      0
     ]
    ],
-   "n_windows": 114,
+   "n_windows": 110,
    "no_predictions_for": [],
    "no_examples_for": []
   },
   "ml": {
-   "accuracy": 0.7719,
-   "macro_f1": 0.7449,
+   "accuracy": 0.6727,
+   "macro_f1": 0.5889,
    "per_class": {
     "standing": {
+     "precision": 0.5,
+     "recall": 1.0,
+     "f1-score": 0.6667,
+     "support": 36.0
+    },
+    "walking": {
+     "precision": 1.0,
+     "recall": 0.0526,
+     "f1-score": 0.1,
+     "support": 38.0
+    },
+    "running": {
      "precision": 1.0,
      "recall": 1.0,
      "f1-score": 1.0,
      "support": 36.0
-    },
-    "walking": {
-     "precision": 1.0,
-     "recall": 0.3158,
-     "f1-score": 0.48,
-     "support": 38.0
-    },
-    "running": {
-     "precision": 0.6061,
-     "recall": 1.0,
-     "f1-score": 0.7547,
-     "support": 40.0
     }
    },
    "labels": [
@@ -122,15 +122,15 @@
      0
     ],
     [
+     36,
+     2,
      0,
-     12,
-     26,
      0
     ],
     [
      0,
      0,
-     40,
+     36,
      0
     ],
     [
@@ -140,31 +140,31 @@
      0
     ]
    ],
-   "n_windows": 114,
+   "n_windows": 110,
    "no_predictions_for": [],
    "no_examples_for": []
   },
   "mlp": {
-   "accuracy": 0.6754,
-   "macro_f1": 0.565,
+   "accuracy": 0.6545,
+   "macro_f1": 0.5515,
    "per_class": {
     "standing": {
-     "precision": 0.8571,
+     "precision": 0.4865,
      "recall": 1.0,
-     "f1-score": 0.9231,
+     "f1-score": 0.6545,
      "support": 36.0
     },
     "walking": {
-     "precision": 1.0,
-     "recall": 0.0263,
-     "f1-score": 0.0513,
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1-score": 0.0,
      "support": 38.0
     },
     "running": {
-     "precision": 0.5634,
+     "precision": 1.0,
      "recall": 1.0,
-     "f1-score": 0.7207,
-     "support": 40.0
+     "f1-score": 1.0,
+     "support": 36.0
     }
    },
    "labels": [
@@ -181,15 +181,15 @@
      0
     ],
     [
-     6,
-     1,
-     31,
+     38,
+     0,
+     0,
      0
     ],
     [
      0,
      0,
-     40,
+     36,
      0
     ],
     [
@@ -199,15 +199,17 @@
      0
     ]
    ],
-   "n_windows": 114,
-   "no_predictions_for": [],
+   "n_windows": 110,
+   "no_predictions_for": [
+    "walking"
+   ],
    "no_examples_for": []
   }
  },
  "timing_protocol": {
   "warmup_windows": 5,
   "passes": 10,
-  "batch_windows": 114,
+  "batch_windows": 110,
   "measured": "підготовка входу методу + прогноз; без читання CSV, HTTP, графіків і метрик",
   "cpu": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
   "system": "Windows-11-10.0.26200-SP0",
@@ -216,42 +218,35 @@
  },
  "rejected_windows": 0,
  "warnings": [],
- "n_disagreements": 37,
+ "n_disagreements": 38,
  "disagreement_groups": [
   {
    "true": "walking",
    "statistical": "unknown",
-   "ml": "running",
-   "mlp": "running",
-   "n": 11
+   "ml": "standing",
+   "mlp": "standing",
+   "n": 3
   },
   {
    "true": "walking",
    "statistical": "unknown",
    "ml": "walking",
-   "mlp": "running",
+   "mlp": "standing",
    "n": 1
   },
   {
    "true": "walking",
    "statistical": "walking",
-   "ml": "running",
-   "mlp": "running",
-   "n": 15
-  },
-  {
-   "true": "walking",
-   "statistical": "walking",
-   "ml": "walking",
-   "mlp": "running",
-   "n": 4
+   "ml": "standing",
+   "mlp": "standing",
+   "n": 33
   },
   {
    "true": "walking",
    "statistical": "walking",
    "ml": "walking",
    "mlp": "standing",
-   "n": 6
+   "n": 1
   }
  ],
  "service_versions": {
@@ -259,6 +254,6 @@
   "sklearn": "1.9.1",
   "torch": "2.15.0+cpu",
   "fastapi": "0.165.0",
-  "streamlit": "1.67.0"
+  "streamlit": "1.68.0"
  }
 }

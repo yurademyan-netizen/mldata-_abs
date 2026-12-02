@@ -1,4 +1,4 @@
 window_id,session_id,t_start_ms,true,statistical,ml,mlp,amag_std,ax_mean,gyro_mag_rms
-P01_walking_03_w020,P01_walking_03,1795633199348.524,walking,walking,running,running,2.865,-1.762,2.4039
-P01_walking_03_w022,P01_walking_03,1795633202356.45,walking,unknown,running,running,3.275,-2.037,2.5687
-P01_walking_03_w010,P01_walking_03,1795633184358.961,walking,walking,walking,standing,2.016,-2.075,2.2746
+P01_walking_03_w016,P01_walking_03,1795633193352.669,walking,walking,standing,standing,2.869,-1.882,2.2575
+P01_walking_03_w032,P01_walking_03,1795633217352.33,walking,unknown,standing,standing,3.016,-1.591,2.9877
+P01_walking_03_w021,P01_walking_03,1795633200847.49,walking,unknown,walking,standing,3.893,-1.64,2.4788

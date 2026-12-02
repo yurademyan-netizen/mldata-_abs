@@ -1,0 +1,5 @@
+          window_id    true statistical       ml      mlp  amag_std  ax_mean  gyro_mag_rms
+P01_walking_03_w016 walking     walking standing standing     2.869   -1.882        2.2575
+P01_walking_03_w032 walking     unknown standing standing     3.016   -1.591        2.9877
+P01_walking_03_w021 walking     unknown  walking standing     3.893   -1.640        2.4788
+Збережено figures/fig1_flow.png, figures/fig2_disagreements.png, results/selected_windows.csv

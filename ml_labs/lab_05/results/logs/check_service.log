@@ -1,0 +1,20 @@
+C:\Users\yrade\OneDrive\Desktop\Requarements.txt\.venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+OK   GET /health — ok
+OK   контрольне вікно, statistical: локально vs API — walking
+OK   контрольне вікно, ml: локально vs API — standing
+OK   контрольне вікно, mlp: локально vs API — standing
+OK   all vs окремі методи — 38 вікон
+OK   POST /predict без label — 38 вікон
+OK   POST /evaluate без label — 422: для оцінювання потрібен стовпець label з правильними мітками
+OK   порожній файл — 422: файл порожній
+OK   немає ax — 422: відсутні обов'язкові стовпці: ax
+OK   нечислове значення — 422: стовпець ay містить 1 нечислових або нескінченних значень
+OK   закоротка сесія — 422: немає жодного валідного вікна: сесія P01/P01_walking_03: 100 вимірювань — замало для вікна з 150
+OK   невідомий клас (evaluate) — 422: невідомі класи в label: ['jumping']; очікуються ['standing', 'walking', 'running']
+OK   невідомий method — 422
+OK   evaluate: однакові window_id і кількість вікон — {'statistical': 110, 'ml': 110, 'mlp': 110}
+OK   метрики API == пряма функція оцінювання — macro-F1 і accuracy
+OK   після перезапуску — ['walking', 'standing', 'standing']
+
+Збережено results/checks.csv
