@@ -15,7 +15,7 @@ UA = {"standing": "стояння", "walking": "ходьба", "running": "бі�
 
 st.set_page_config(page_title="Розпізнавання активності", layout="wide")
 st.title("Розпізнавання фізичної активності")
-st.caption("Статистичні правила (ЛР2) · Logistic Regression (ЛР3) · MLP (ЛР4) — через FastAPI")
+st.caption("Статистичні правила (ЛР2) · ML-модель (ЛР3; версія — у бічній панелі) · MLP (ЛР4) — через FastAPI")
 
 
 def api_call(path, **kwargs):

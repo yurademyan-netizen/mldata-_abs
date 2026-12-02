@@ -1,6 +1,7 @@
 """Рисунки для звіту ЛР5: схема потоку даних і сигнали вікон, де підходи помиляються або розходяться.
 Запуск з кореня lab_05 після scripts/run_evaluation.py:  python scripts/make_report_figures.py
 Результат: figures/fig1_flow.png, figures/fig2_disagreements.png, results/selected_windows.csv"""
+import json
 import sys
 from pathlib import Path
 
@@ -16,6 +17,9 @@ from core.preprocessing import prepare  # noqa: E402
 
 FIG, RES = ROOT / "figures", ROOT / "results"
 FIG.mkdir(exist_ok=True)
+# назва обраної в ЛР3 моделі для схеми (модель обирається за validation і може змінюватися)
+ML_MODEL = json.load(open(ROOT / "artifacts/ml_metadata.json", encoding="utf-8"))["model"]
+ML_SHORT = {"Logistic Regression": "StandardScaler + LogReg", "k-NN": "StandardScaler + k-NN"}.get(ML_MODEL, ML_MODEL)
 UA = {"standing": "стояння", "walking": "ходьба", "running": "біг", "unknown": "unknown"}
 plt.rcParams.update({"figure.dpi": 110, "savefig.dpi": 160, "font.size": 9, "axes.spines.top": False,
                      "axes.spines.right": False, "axes.grid": True, "grid.color": "#e6e6e6", "axes.axisbelow": True,
@@ -43,7 +47,7 @@ box(41, TOP, 21, H, "Перевірка CSV\nстовпці, числа,\nпор
 box(66, TOP, 24, H, "Вікна 3 с, крок 1,5 с\n(150 / 75 вимірювань),\nне через розриви > 100 мс")
 box(94, TOP, 25.5, H, "12 ознак\nmean, std, RMS\nдля ax, ay, az, |a|")
 box(41, MID, 21, H, "Правила ЛР2\nstd|a| і rms|ω|\n→ клас або unknown", fc="#eef7ee", ec="#4f9a57")
-box(66, MID, 24, H, "Pipeline ЛР3\nStandardScaler + LogReg\n→ predict_proba", fc="#eef7ee", ec="#4f9a57")
+box(66, MID, 24, H, f"Pipeline ЛР3\n{ML_SHORT}\n→ predict_proba", fc="#eef7ee", ec="#4f9a57")
 box(94, MID, 25.5, H, "MLP ЛР4 (PyTorch)\nscaler → logits\n→ softmax", fc="#eef7ee", ec="#4f9a57")
 box(41, BOT, 49, H, "Спільний формат результату для кожного вікна:\nwindow_id, межі, method, predicted_label,\n"
     "model_version, processing_ms, class_scores (null для правил)")

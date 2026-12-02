@@ -1,0 +1,1 @@
+{"status":"ok","methods":{"statistical":{"available":true,"version":"rules_v1","error":null},"ml":{"available":true,"version":"ml_knn_v1","error":null},"mlp":{"available":true,"version":"mlp_v1","error":null}},"classes":["standing","walking","running"],"window_samples":150,"step_samples":75,"fs_hz":50}

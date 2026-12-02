@@ -1,5 +1,5 @@
 ,standing,walking,running,unknown
 standing,36,0,0,0
-walking,0,12,26,0
-running,0,0,40,0
+walking,36,2,0,0
+running,0,0,36,0
 unknown,0,0,0,0

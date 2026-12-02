@@ -1,0 +1,7 @@
+скопійовано: lab_02\config.json -> artifacts/rules_config.json
+скопійовано: lab_03\artifacts\activity_pipeline.joblib -> artifacts/ml_pipeline.joblib
+скопійовано: lab_03\artifacts\metadata.json -> artifacts/ml_metadata.json
+скопійовано: lab_04\artifacts\mlp_state.pt -> artifacts/mlp_state.pt
+скопійовано: lab_04\artifacts\scaler.joblib -> artifacts/mlp_scaler.joblib
+скопійовано: lab_04\artifacts\metadata.json -> artifacts/mlp_metadata.json
+записано artifacts/metadata.json

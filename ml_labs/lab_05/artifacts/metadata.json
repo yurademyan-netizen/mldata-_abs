@@ -67,20 +67,20 @@
    ],
    "thresholds": {
     "rest_acc": 0.2692,
-    "rest_gyro": 0.2973,
-    "run_acc": 3.1575,
-    "run_gyro": 2.8444
+    "rest_gyro": 0.2658,
+    "run_acc": 3.637,
+    "run_gyro": 2.6508
    }
   },
   "ml": {
-   "version": "ml_lr_v1",
+   "version": "ml_knn_v1",
    "source": "ЛР3",
-   "type": "Logistic Regression (C=0.1)",
+   "type": "k-NN (k=5)",
    "train_versions": {
-    "python": "3.13.18",
+    "python": "3.14.3",
     "sklearn": "1.9.1",
-    "numpy": "2.5.3",
-    "pandas": "3.0.5",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
     "joblib": "1.6.0"
    }
   },
@@ -107,6 +107,6 @@
   "sklearn": "1.9.1",
   "torch": "2.15.0+cpu",
   "fastapi": "0.165.0",
-  "streamlit": "1.67.0"
+  "streamlit": "1.68.0"
  }
 }

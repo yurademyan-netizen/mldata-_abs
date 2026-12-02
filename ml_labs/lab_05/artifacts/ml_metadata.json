@@ -1,6 +1,6 @@
 {
- "model": "Logistic Regression",
- "params": "C=0.1",
+ "model": "k-NN",
+ "params": "k=5",
  "pipeline_file": "activity_pipeline.joblib",
  "feature_order": [
   "ax_mean",
@@ -29,10 +29,10 @@
  "seed": 42,
  "split_file": "data/split.csv",
  "versions": {
-  "python": "3.13.18",
+  "python": "3.14.3",
   "sklearn": "1.9.1",
-  "numpy": "2.5.3",
-  "pandas": "3.0.5",
+  "numpy": "2.5.5",
+  "pandas": "3.1.1",
   "joblib": "1.6.0"
  }
 }
