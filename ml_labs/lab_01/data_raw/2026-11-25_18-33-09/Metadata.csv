@@ -1,0 +1,2 @@
+version,device name,recording epoch time,recording time,recording timezone,platform,appVersion,device id,sensors,sampleRateMs,standardisation,platform version
+3,iPhone 15 Pro,1795631589075,2026-11-25_18-33-09,Europe/Kiev,ios,1.68.1,3390cbd5-87fa-4631-960e-bb0f8383cdec,Accelerometer|Gravity|Gyroscope|Annotation|GyroscopeUncalibrated|AccelerometerUncalibrated,20|20|20||20|20,false,18.5

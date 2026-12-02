@@ -1,0 +1,10 @@
+session_id,activity,record_s,activity_start_s,activity_end_s,activity_s,phases
+P01_standing_01,standing,68.8,6.9,60.3,53.4,moving 0–2 → other 2–6 → still 6–61 → other 61–63 → moving 64–65 → other 65–66 → still 66–69
+P01_walking_01,walking,83.4,8.2,75.0,66.7,moving 0–2 → other 2–4 → still 4–6 → other 6–6 → moving 6–77 → other 77–77 → still 77–83
+P01_running_01,running,78.5,9.8,66.3,56.5,other 0–0 → moving 0–2 → other 2–3 → still 3–8 → moving 8–68 → other 68–69 → still 69–73 → other 73–74 → moving 74–76 → other 76–79
+P01_standing_02,standing,65.5,5.3,59.2,53.9,other 0–1 → moving 1–4 → other 4–5 → still 5–60 → other 60–61 → moving 61–63 → other 63–64 → still 64–65 → other 65–66
+P01_walking_02,walking,87.5,13.3,76.8,63.5,other 0–3 → moving 4–5 → other 5–6 → still 6–10 → other 10–11 → moving 11–79 → other 79–80 → still 80–84 → other 84–85 → moving 85–87 → other 87–88
+P01_running_02,running,74.0,8.6,63.8,55.2,moving 0–2 → other 2–3 → still 3–6 → other 6–7 → moving 7–66 → other 66–67 → still 67–71 → other 71–71 → moving 71–73 → other 73–74
+P01_standing_03,standing,72.7,10.3,66.3,56.0,moving 0–0 → other 0–2 → moving 2–4 → other 4–5 → still 6–9 → other 9–10 → still 10–67 → other 67–68 → moving 68–70 → other 70–71 → still 71–73
+P01_walking_03,walking,80.3,10.3,68.8,58.6,other 0–1 → moving 1–3 → other 3–5 → still 5–8 → other 8–8 → moving 8–71 → other 71–71 → still 71–76 → other 76–77 → moving 77–79 → other 79–80
+P01_running_03,running,76.7,9.5,66.0,56.4,moving 0–2 → other 2–3 → still 3–5 → other 5–8 → moving 8–68 → other 68–69 → still 69–73 → other 73–73 → moving 73–75 → other 75–77

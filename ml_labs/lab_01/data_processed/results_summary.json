@@ -1,0 +1,575 @@
+{
+ "device": "iPhone 15 Pro",
+ "ios": "18.5",
+ "app_version": "1.68.1",
+ "app_versions": {
+  "1.68.1": [
+   "2026-11-25_18-33-09",
+   "2026-11-25_18-35-44",
+   "2026-11-25_18-46-54",
+   "2026-11-25_18-49-11"
+  ],
+  "1.69": [
+   "2026-12-02_19-42-17",
+   "2026-12-02_19-44-02",
+   "2026-11-25_18-56-48",
+   "2026-11-25_18-59-19",
+   "2026-12-02_19-45-41"
+  ]
+ },
+ "n_full": 34396,
+ "n_clean": 26019,
+ "nulls_total": 0,
+ "fs_mean": 50.03,
+ "dt_median": 19.99,
+ "dt_max": 35.0,
+ "missed": 1,
+ "dups": 0,
+ "unsorted": 0,
+ "share_within_1ms": 99.94,
+ "merge_unmatched": 2,
+ "acc_mag_rest_mean": 9.75,
+ "acc_mag_rest_std": 0.042,
+ "gyro_bias": {
+  "gyro_x": -0.0008,
+  "gyro_y": -0.007,
+  "gyro_z": 0.0061
+ },
+ "gyro_rest_std": 0.0243,
+ "acc_mag_max": 107.7,
+ "gyro_mag_max": 20.2,
+ "balance": [
+  {
+   "activity": "standing",
+   "sessions": 3,
+   "samples": 8168,
+   "duration_s": 163.4,
+   "share_%": 31.4
+  },
+  {
+   "activity": "walking",
+   "sessions": 3,
+   "samples": 9444,
+   "duration_s": 188.9,
+   "share_%": 36.3
+  },
+  {
+   "activity": "running",
+   "sessions": 3,
+   "samples": 8407,
+   "duration_s": 168.1,
+   "share_%": 32.3
+  }
+ ],
+ "protocol_ok": true,
+ "per_act": [
+  {
+   "activity": "standing",
+   "sessions": 3,
+   "samples": 8168,
+   "duration_s": 163.2,
+   "mean_session_s": 54.4
+  },
+  {
+   "activity": "walking",
+   "sessions": 3,
+   "samples": 9444,
+   "duration_s": 188.7,
+   "mean_session_s": 62.9
+  },
+  {
+   "activity": "running",
+   "sessions": 3,
+   "samples": 8407,
+   "duration_s": 168.0,
+   "mean_session_s": 56.0
+  }
+ ],
+ "total_clean_s": 519.9,
+ "stats_all": [
+  {
+   "index": "acc_x",
+   "min": -16.704,
+   "max": 23.567,
+   "mean": 1.392,
+   "median": 1.367,
+   "std": 3.881
+  },
+  {
+   "index": "acc_y",
+   "min": -6.897,
+   "max": 42.04,
+   "mean": 9.629,
+   "median": 9.405,
+   "std": 4.031
+  },
+  {
+   "index": "acc_z",
+   "min": -101.686,
+   "max": 32.345,
+   "mean": -0.203,
+   "median": 0.582,
+   "std": 5.086
+  },
+  {
+   "index": "gyro_x",
+   "min": -8.036,
+   "max": 8.125,
+   "mean": 0.25,
+   "median": 0.006,
+   "std": 1.37
+  },
+  {
+   "index": "gyro_y",
+   "min": -11.857,
+   "max": 18.048,
+   "mean": 0.62,
+   "median": 0.03,
+   "std": 1.501
+  },
+  {
+   "index": "gyro_z",
+   "min": -3.777,
+   "max": 6.292,
+   "mean": -0.014,
+   "median": 0.005,
+   "std": 0.77
+  }
+ ],
+ "stats_act": {
+  "standing": [
+   {
+    "index": "acc_x",
+    "min": -3.65,
+    "max": 2.754,
+    "mean": -0.491,
+    "median": -0.95,
+    "std": 2.298
+   },
+   {
+    "index": "acc_y",
+    "min": 8.25,
+    "max": 10.11,
+    "mean": 9.392,
+    "median": 9.397,
+    "std": 0.214
+   },
+   {
+    "index": "acc_z",
+    "min": 0.157,
+    "max": 1.869,
+    "mean": 1.045,
+    "median": 1.093,
+    "std": 0.45
+   },
+   {
+    "index": "gyro_x",
+    "min": -0.316,
+    "max": 0.296,
+    "mean": -0.001,
+    "median": -0.001,
+    "std": 0.024
+   },
+   {
+    "index": "gyro_y",
+    "min": -0.665,
+    "max": 0.774,
+    "mean": -0.007,
+    "median": -0.007,
+    "std": 0.04
+   },
+   {
+    "index": "gyro_z",
+    "min": -0.098,
+    "max": 0.172,
+    "mean": 0.006,
+    "median": 0.006,
+    "std": 0.009
+   }
+  ],
+  "walking": [
+   {
+    "index": "acc_x",
+    "min": -11.414,
+    "max": 12.837,
+    "mean": 1.062,
+    "median": 1.468,
+    "std": 2.876
+   },
+   {
+    "index": "acc_y",
+    "min": 2.592,
+    "max": 20.321,
+    "mean": 9.667,
+    "median": 9.586,
+    "std": 1.892
+   },
+   {
+    "index": "acc_z",
+    "min": -31.059,
+    "max": 13.929,
+    "mean": -0.151,
+    "median": 0.234,
+    "std": 3.171
+   },
+   {
+    "index": "gyro_x",
+    "min": -4.686,
+    "max": 5.041,
+    "mean": 0.073,
+    "median": 0.047,
+    "std": 1.263
+   },
+   {
+    "index": "gyro_y",
+    "min": -7.647,
+    "max": 11.501,
+    "mean": 0.658,
+    "median": 0.55,
+    "std": 1.621
+   },
+   {
+    "index": "gyro_z",
+    "min": -2.071,
+    "max": 2.659,
+    "mean": -0.018,
+    "median": -0.011,
+    "std": 0.413
+   }
+  ],
+  "running": [
+   {
+    "index": "acc_x",
+    "min": -16.704,
+    "max": 23.567,
+    "mean": 3.593,
+    "median": 3.461,
+    "std": 4.878
+   },
+   {
+    "index": "acc_y",
+    "min": -6.897,
+    "max": 42.04,
+    "mean": 9.816,
+    "median": 9.105,
+    "std": 6.792
+   },
+   {
+    "index": "acc_z",
+    "min": -101.686,
+    "max": 32.345,
+    "mean": -1.472,
+    "median": -0.522,
+    "std": 8.09
+   },
+   {
+    "index": "gyro_x",
+    "min": -8.036,
+    "max": 8.125,
+    "mean": 0.691,
+    "median": 0.588,
+    "std": 1.93
+   },
+   {
+    "index": "gyro_y",
+    "min": -11.857,
+    "max": 18.048,
+    "mean": 1.188,
+    "median": 1.23,
+    "std": 1.821
+   },
+   {
+    "index": "gyro_z",
+    "min": -3.777,
+    "max": 6.292,
+    "mean": -0.029,
+    "median": -0.121,
+    "std": 1.281
+   }
+  ]
+ },
+ "rolling_std_p1_p99": {
+  "standing": [
+   0.015,
+   0.249
+  ],
+  "walking": [
+   1.327,
+   3.904
+  ],
+  "running": [
+   5.504,
+   12.864
+  ]
+ },
+ "dist": {
+  "standing": {
+   "acc_med": 9.749082178857144,
+   "acc_iqr": 0.026331889450757373,
+   "gyro_med": 0.024393765324535056
+  },
+  "walking": {
+   "acc_med": 10.083665155987699,
+   "acc_iqr": 2.192710291383259,
+   "gyro_med": 1.5644219764473024
+  },
+  "running": {
+   "acc_med": 13.188950594412782,
+   "acc_iqr": 10.635738906529955,
+   "gyro_med": 2.758558704617136
+  }
+ },
+ "corr_top_all": {
+  "acc_y~acc_mag": 0.75,
+  "gyro_y~gyro_mag": 0.47,
+  "gyro_x~gyro_z": 0.42,
+  "acc_z~acc_mag": -0.4,
+  "acc_mag~gyro_mag": 0.38,
+  "acc_x~acc_mag": 0.36
+ },
+ "corr_top_act": {
+  "standing": {
+   "acc_x~acc_z": -0.98,
+   "acc_y~acc_z": -0.44,
+   "gyro_y~gyro_z": 0.42,
+   "acc_x~acc_y": 0.38,
+   "gyro_x~gyro_z": -0.36,
+   "gyro_x~gyro_y": -0.35
+  },
+  "walking": {
+   "acc_y~acc_mag": 0.87,
+   "gyro_y~gyro_mag": 0.47,
+   "acc_z~acc_mag": -0.39,
+   "acc_mag~gyro_mag": 0.2,
+   "gyro_x~gyro_z": 0.2,
+   "acc_y~gyro_mag": 0.19
+  },
+  "running": {
+   "acc_y~acc_mag": 0.79,
+   "gyro_x~gyro_z": 0.51,
+   "acc_z~acc_mag": -0.36,
+   "gyro_x~gyro_mag": 0.36,
+   "acc_x~acc_mag": 0.31,
+   "gyro_y~gyro_mag": 0.29
+  }
+ },
+ "standing_xz_within": {
+  "P01_standing_01": 0.15,
+  "P01_standing_02": -0.24,
+  "P01_standing_03": 0.15
+ },
+ "cadence": {
+  "running": {
+   "step_hz": 2.77,
+   "stride_hz": 1.37,
+   "steps_per_min": 166.0
+  },
+  "walking": {
+   "step_hz": 1.63,
+   "stride_hz": 0.81,
+   "steps_per_min": 98.0
+  }
+ },
+ "power": {
+  "running": 39.581,
+  "standing": 0.0,
+  "walking": 3.27
+ },
+ "windows": {
+  "standing": 104,
+  "walking": 122,
+  "running": 107
+ },
+ "fisher_top": {
+  "acc_y_std": 43.76,
+  "acc_x_std": 37.87,
+  "gyro_z_rms": 31.8,
+  "gyro_z_std": 31.56,
+  "gyro_mag_mean": 23.4,
+  "acc_mag_std": 23.21,
+  "gyro_mag_rms": 20.73,
+  "acc_mag_mean": 20.29
+ },
+ "fisher_bottom": {
+  "acc_z_mean": 2.427,
+  "acc_x_mean": 0.819,
+  "acc_y_mean": 0.344,
+  "gyro_z_mean": 0.026
+ },
+ "win_std_ranges": {
+  "standing": [
+   0.015,
+   0.253
+  ],
+  "walking": [
+   1.505,
+   3.893
+  ],
+  "running": [
+   5.862,
+   11.226
+  ]
+ },
+ "roll_range": [
+  -18.4,
+  24.4
+ ],
+ "tilt_range": [
+  8.5,
+  27.1
+ ],
+ "orientation": [
+  {
+   "session_id": "P01_standing_01",
+   "roll_deg": 15.3,
+   "tilt_from_y_deg": 15.5
+  },
+  {
+   "session_id": "P01_walking_01",
+   "roll_deg": 17.6,
+   "tilt_from_y_deg": 18.0
+  },
+  {
+   "session_id": "P01_running_01",
+   "roll_deg": 19.0,
+   "tilt_from_y_deg": 19.6
+  },
+  {
+   "session_id": "P01_standing_02",
+   "roll_deg": -18.4,
+   "tilt_from_y_deg": 20.5
+  },
+  {
+   "session_id": "P01_walking_02",
+   "roll_deg": 10.1,
+   "tilt_from_y_deg": 10.9
+  },
+  {
+   "session_id": "P01_running_02",
+   "roll_deg": 16.8,
+   "tilt_from_y_deg": 18.2
+  },
+  {
+   "session_id": "P01_standing_03",
+   "roll_deg": -5.6,
+   "tilt_from_y_deg": 8.5
+  },
+  {
+   "session_id": "P01_walking_03",
+   "roll_deg": -10.9,
+   "tilt_from_y_deg": 11.2
+  },
+  {
+   "session_id": "P01_running_03",
+   "roll_deg": 24.4,
+   "tilt_from_y_deg": 27.1
+  }
+ ],
+ "drift": {
+  "acc_mag_mean": {
+   "standing": 1.95,
+   "walking": 1.03,
+   "running": 0.33
+  },
+  "acc_mag_std": {
+   "standing": 0.46,
+   "walking": 0.89,
+   "running": 0.39
+  },
+  "acc_x_mean": {
+   "standing": 67.33,
+   "walking": 12.58,
+   "running": 1.02
+  },
+  "acc_x_std": {
+   "standing": 0.33,
+   "walking": 0.41,
+   "running": 0.46
+  },
+  "acc_y_mean": {
+   "standing": 16.53,
+   "walking": 1.69,
+   "running": 0.69
+  },
+  "acc_z_mean": {
+   "standing": 10.48,
+   "walking": 4.06,
+   "running": 1.19
+  },
+  "gyro_mag_mean": {
+   "standing": 0.27,
+   "walking": 0.5,
+   "running": 0.8
+  }
+ },
+ "turns_table": [
+  {
+   "session_id": "P01_walking_01",
+   "activity": "walking",
+   "duration_s": 66.7,
+   "total_rotation_deg": 2739,
+   "turns_180": 15.2,
+   "seconds_per_turn": 4.4,
+   "windows_with_turn_%": 74
+  },
+  {
+   "session_id": "P01_running_01",
+   "activity": "running",
+   "duration_s": 56.4,
+   "total_rotation_deg": 4229,
+   "turns_180": 23.5,
+   "seconds_per_turn": 2.4,
+   "windows_with_turn_%": 100
+  },
+  {
+   "session_id": "P01_walking_02",
+   "activity": "walking",
+   "duration_s": 63.5,
+   "total_rotation_deg": 2277,
+   "turns_180": 12.7,
+   "seconds_per_turn": 5.0,
+   "windows_with_turn_%": 59
+  },
+  {
+   "session_id": "P01_running_02",
+   "activity": "running",
+   "duration_s": 55.2,
+   "total_rotation_deg": 4248,
+   "turns_180": 23.6,
+   "seconds_per_turn": 2.3,
+   "windows_with_turn_%": 100
+  },
+  {
+   "session_id": "P01_walking_03",
+   "activity": "walking",
+   "duration_s": 58.5,
+   "total_rotation_deg": 2291,
+   "turns_180": 12.7,
+   "seconds_per_turn": 4.6,
+   "windows_with_turn_%": 66
+  },
+  {
+   "session_id": "P01_running_03",
+   "activity": "running",
+   "duration_s": 56.4,
+   "total_rotation_deg": 4543,
+   "turns_180": 25.2,
+   "seconds_per_turn": 2.2,
+   "windows_with_turn_%": 100
+  }
+ ],
+ "test": {
+  "duration_s": 40.4,
+  "acc_rows": 2023,
+  "gyro_rows": 2022,
+  "fs": 50.02,
+  "dt_max_ms": 23.7,
+  "columns": [
+   "time",
+   "seconds_elapsed",
+   "z",
+   "y",
+   "x"
+  ]
+ }
+}
