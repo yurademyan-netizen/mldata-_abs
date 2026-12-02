@@ -2,3 +2,9 @@
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+
+# тимчасові архіви й копії (не для репозиторію)
+ml_labs/for_report.zip
+ml_labs/lab_01.zip
+ml_labs/new_running.zip
+ml_labs/lab_01_old/
