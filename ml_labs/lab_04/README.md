@@ -9,12 +9,18 @@
    ```
    pip install -r lab_04/requirements.txt
    ```
-2. Відкрити `lab_04/notebooks/lab4_mlp.ipynb`, вибрати ядро `.venv` і натиснути **Run All**.
+2. Якщо ЛР3 перераховувалась — з папки `lab_04` виконати `python sync_from_lab3.py` (копіює `features_12.csv`,
+   `split.csv` і записує `data/lab3_reference.json` з результатів ЛР3).
+   Відкрити `lab_04/notebooks/lab4_mlp.ipynb`, вибрати ядро `.venv` і натиснути **Run All**.
 3. Результати: `results/lab4_results.json`, `results/history.csv`, `figures/`, артефакти в `artifacts/`.
    Звіт: `report.docx` / `report.pdf`.
 
 Перевірено: Python 3.14.3, PyTorch 2.15.0 (CPU), scikit-learn 1.9.1; навчання детерміноване, повторний запуск
-дає ті самі метрики (validation macro-F1 0,7787, test macro-F1 0,5650, test accuracy 0,6754).
+дає ті самі метрики (validation macro-F1 0,5413, test macro-F1 0,5515, test accuracy 0,6545).
+
+Порівняння з обраною моделлю ЛР3 (`data/lab3_reference.json`, k-NN k=5): validation 1,000, test macro-F1 0,5889,
+test accuracy 0,6727. Обидві моделі розпізнають стояння й біг без помилок, але відносять ходьбу з нахилом телефона,
+якого не було в train, до стояння (MLP — уже на validation); плутанини «ходьба → біг» немає.
 
 ## Модель
 
